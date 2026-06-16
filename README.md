@@ -2,6 +2,8 @@
 
 Mini Dungeon Crawl — a browser dungeon crawler in pure JavaScript and HTML.
 
+![MiniDungeonCrawl](assets/readme-art.png)
+
 ## ▶️ Play now
 
 **[https://wethecom.github.io/MiniDungeonCrawl/](https://wethecom.github.io/MiniDungeonCrawl/)**
